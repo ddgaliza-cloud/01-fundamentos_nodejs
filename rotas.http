@@ -1,0 +1,34 @@
+GET http://localhost:3000/
+
+
+###
+# Lista de usuarios
+GET http://localhost:3000/users?nome=Davi&email=davi@email.com&telefone=123456789
+
+###
+#detalhes do usuario
+GET http://localhost:3000/users/45
+
+###
+# Cadastro de usuario
+
+POST http://localhost:3000/users
+
+###
+Content-Type: application/json
+
+{
+  "nome": "Davi",
+  "email": "davi@email.com",
+  "telefone": "123456789"
+}
+###
+#Atualização de usuario
+PUT http://localhost:3000/users/45
+
+###
+# Exclusão de usuario
+DELETE http://localhost:3000/users/45
+
+###
+GET http://localhost:3000/users/45/pedido/896B
